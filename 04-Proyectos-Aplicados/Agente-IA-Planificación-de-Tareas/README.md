@@ -24,9 +24,5 @@ Planificación operativa y priorización de tareas
 
 Requiere revisar el entorno de ejecución y validar los resultados.
 
-## Fuentes y derechos
-
-Revisar
-
 [Volver a la categoría](../README.md)
 <!-- PORTAFOLIO:FIN -->
