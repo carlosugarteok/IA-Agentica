@@ -1,3 +1,4 @@
+<!-- PORTAFOLIO:INICIO -->
 # Proyectos Aplicados
 
 [Volver al repositorio](../README.md)
@@ -6,4 +7,5 @@
 
 | Material | Tema | Línea profesional |
 |---|---|---|
-| [Agente IA Planificación de Tareas](Agente-IA-Planificaci%C3%B3n-de-Tareas/README.md) |  |  |
+| [Agente de IA para planificación de tareas](Agente-IA-Planificaci%C3%B3n-de-Tareas/README.md) | Planificación autónoma | Desarrollo de Soluciones |
+<!-- PORTAFOLIO:FIN -->

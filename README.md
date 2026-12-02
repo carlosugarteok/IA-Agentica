@@ -1,3 +1,4 @@
+<!-- PORTAFOLIO:INICIO -->
 # IA Agentica
 
 Biblioteca profesional de conocimiento y aplicaciones.
@@ -10,4 +11,5 @@ Biblioteca profesional de conocimiento y aplicaciones.
 
 | Material | Tema | Línea profesional |
 |---|---|---|
-| [Agente IA Planificación de Tareas](04-Proyectos-Aplicados/Agente-IA-Planificaci%C3%B3n-de-Tareas/README.md) |  |  |
+| [Agente de IA para planificación de tareas](04-Proyectos-Aplicados/Agente-IA-Planificaci%C3%B3n-de-Tareas/README.md) | Planificación autónoma | Desarrollo de Soluciones |
+<!-- PORTAFOLIO:FIN -->
