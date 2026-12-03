@@ -1,0 +1,5 @@
+crewai
+llama-cpp-python
+transformers
+accelerate
+langchain
