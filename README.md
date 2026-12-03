@@ -12,6 +12,7 @@ Biblioteca profesional de conocimiento y aplicaciones.
 
 | Material | Tema | Línea profesional |
 |---|---|---|
+| [Agente RAG sin desperdicios](02-Arquitecturas/IAG-A02-Agente%20RAG%20sin%20desperdicios/README.md) |  |  |
 | [Agentic RAG Hacia DS](02-Arquitecturas/IAG-A02-Agentic%20RAG_Hacia_DS/README.md) |  |  |
 | [Agente de IA para planificación de tareas](04-Proyectos-Aplicados/Agente-IA-Planificaci%C3%B3n-de-Tareas/README.md) | Planificación autónoma | Desarrollo de Soluciones |
 <!-- PORTAFOLIO:FIN -->
