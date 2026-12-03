@@ -13,4 +13,5 @@
 | [Agentic RAG Hacia DS](IAG-A02-Agentic%20RAG_Hacia_DS/README.md) |  |  |
 | [Patrones Arquitectura Multi Agente](IAG-A02-Patrones-Arquitectura-Multi-Agente/README.md) |  |  |
 | [Patrones Diseño Sistemas IA agentica robustos](IAG-A02-Patrones-Dise%C3%B1o-Sistemas-IA-agentica-robustos/README.md) |  |  |
+| [Sistema multiagente API Gemini](IAG-A02-Sistema-multiagente-API-Gemini/README.md) |  |  |
 <!-- PORTAFOLIO:FIN -->
