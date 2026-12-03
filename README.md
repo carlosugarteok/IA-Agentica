@@ -7,6 +7,7 @@ Biblioteca profesional de conocimiento y aplicaciones.
 
 - [Fundamentos](01-Fundamentos/README.md)
 - [Arquitecturas](02-Arquitecturas/README.md)
+- [Frameworks y Herramientas](03-Frameworks-y-Herramientas/README.md)
 - [Proyectos Aplicados](04-Proyectos-Aplicados/README.md)
 - [Casos de Uso](05-Casos-de-Uso/README.md)
 - [Recursos Educativos](08-Recursos-Educativos/README.md)
@@ -22,8 +23,23 @@ Biblioteca profesional de conocimiento y aplicaciones.
 | [Asistentes Personales](01-Fundamentos/IAG-F01-Asistentes-Personales/README.md) |  |  |
 | [Codificación agentica para resolver problemas](01-Fundamentos/IAG-F01-Codificaci%C3%B3n-agentica-para-resolver-problemas/README.md) |  |  |
 | [Codificación con Google Jules](01-Fundamentos/IAG-F01-Codificaci%C3%B3n-con-Google-Jules/README.md) |  |  |
+| [Conceptos](01-Fundamentos/IAG-F01-Conceptos/README.md) |  |  |
+| [Conceptos Clave](01-Fundamentos/IAG-F01-Conceptos-Clave/README.md) |  |  |
+| [Conceptos Clave 2](01-Fundamentos/IAG-F01-Conceptos-Clave-2/README.md) |  |  |
+| [Conecta Agente de IA a Internet](01-Fundamentos/IAG-F01-Conecta-Agente-de-IA-a-Internet/README.md) |  |  |
+| [Cursos Agentes IA](01-Fundamentos/IAG-F01-Cursos-Agentes-IA/README.md) |  |  |
+| [Decision y Métodos de análisis Agente RAG](01-Fundamentos/IAG-F01-Decision-y-M%C3%A9todos-de-an%C3%A1lisis-Agente-RAG/README.md) |  |  |
+| [Evaluaciones](01-Fundamentos/IAG-F01-Evaluaciones/README.md) |  |  |
+| [IA Agentica](01-Fundamentos/IAG-F01-IA%20Agentica/README.md) |  |  |
 | [IA Agentica](01-Fundamentos/IAG-F01-IA_Agentica/README.md) |  |  |
 | [Interfaz web Agente IA local](01-Fundamentos/IAG-F01-Interfaz-web-Agente-IA-local/README.md) |  |  |
+| [Pasos para Dominar IA Agente](01-Fundamentos/IAG-F01-Pasos-para-Dominar-IA-Agente/README.md) |  |  |
+| [Projects](01-Fundamentos/IAG-F01-Projects/README.md) |  |  |
+| [Projects 2](01-Fundamentos/IAG-F01-Projects-2/README.md) |  |  |
+| [Projects que Resuelven Problemas Reales](01-Fundamentos/IAG-F01-Projects-que-Resuelven-Problemas-Reales/README.md) |  |  |
+| [RAG agente híbrido con búsqueda combinada](01-Fundamentos/IAG-F01-RAG-agente-h%C3%ADbrido-con-b%C3%BAsqueda-combinada/README.md) |  |  |
+| [Sistemas Autónomos](01-Fundamentos/IAG-F01-Sistemas-Aut%C3%B3nomos/README.md) |  |  |
+| [Temas a saber](01-Fundamentos/IAG-F01-Temas-a-saber/README.md) |  |  |
 | [Agente RAG sin desperdicios](02-Arquitecturas/IAG-A02-Agente%20RAG%20sin%20desperdicios/README.md) |  |  |
 | [Agente IA para Dominar un Juego](02-Arquitecturas/IAG-A02-Agente_IA_para_Dominar_un_Juego/README.md) |  |  |
 | [Agentes IA con CrewAI](02-Arquitecturas/IAG-A02-Agentes_IA_con_CrewAI/README.md) |  |  |
@@ -31,6 +47,7 @@ Biblioteca profesional de conocimiento y aplicaciones.
 | [Patrones Arquitectura Multi Agente](02-Arquitecturas/IAG-A02-Patrones-Arquitectura-Multi-Agente/README.md) |  |  |
 | [Patrones Diseño Sistemas IA agentica robustos](02-Arquitecturas/IAG-A02-Patrones-Dise%C3%B1o-Sistemas-IA-agentica-robustos/README.md) |  |  |
 | [Sistema multiagente API Gemini](02-Arquitecturas/IAG-A02-Sistema-multiagente-API-Gemini/README.md) |  |  |
+| [Agentes de Código](03-Frameworks-y-Herramientas/IAG-H03-Agentes%20de%20C%C3%B3digo/README.md) |  |  |
 | [Implementacion Agentic RAG LangChain Parte 1](04-Proyectos-Aplicados/IAG-P04-Implementacion-Agentic-RAG-LangChain-Parte-1/README.md) |  |  |
 | [Implementación Memoria a Largo Plazo](04-Proyectos-Aplicados/IAG-P04-Implementaci%C3%B3n-Memoria-a-Largo-Plazo/README.md) |  |  |
 | [Agente de IA para planificación de tareas](04-Proyectos-Aplicados/IAG-P04-Planificaci%C3%B3n-de-Tareas/README.md) | Planificación autónoma | Desarrollo de Soluciones |
