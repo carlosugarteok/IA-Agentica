@@ -10,6 +10,7 @@ Biblioteca profesional de conocimiento y aplicaciones.
 - [Frameworks y Herramientas](03-Frameworks-y-Herramientas/README.md)
 - [Proyectos Aplicados](04-Proyectos-Aplicados/README.md)
 - [Casos de Uso](05-Casos-de-Uso/README.md)
+- [Investigacion](06-Investigacion/README.md)
 - [Recursos Educativos](08-Recursos-Educativos/README.md)
 
 ## Catálogo de materiales
@@ -48,6 +49,19 @@ Biblioteca profesional de conocimiento y aplicaciones.
 | [Patrones Diseño Sistemas IA agentica robustos](02-Arquitecturas/IAG-A02-Patrones-Dise%C3%B1o-Sistemas-IA-agentica-robustos/README.md) |  |  |
 | [Sistema multiagente API Gemini](02-Arquitecturas/IAG-A02-Sistema-multiagente-API-Gemini/README.md) |  |  |
 | [Agentes de Código](03-Frameworks-y-Herramientas/IAG-H03-Agentes%20de%20C%C3%B3digo/README.md) |  |  |
+| [Frameworks](03-Frameworks-y-Herramientas/IAG-H03-Frameworks/README.md) |  |  |
+| [Frameworks 2](03-Frameworks-y-Herramientas/IAG-H03-Frameworks-2/README.md) |  |  |
+| [Modelos pequeños lenguaje llamadas agentivas herramientas](03-Frameworks-y-Herramientas/IAG-H03-Modelos-peque%C3%B1os-lenguaje-llamadas-agentivas-herramientas/README.md) |  |  |
+| [Programación Agentica en CLI Alternativas a Claude Code](03-Frameworks-y-Herramientas/IAG-H03-Programaci%C3%B3n%20Agentica%20en%20CLI%20Alternativas%20a%20Claude%20Code/README.md) |  |  |
+| [Sistemas agenticos efectivos con LangGraph](03-Frameworks-y-Herramientas/IAG-H03-Sistemas-agenticos-efectivos-con-LangGraph/README.md) |  |  |
+| [Agente IA](04-Proyectos-Aplicados/IAG-P04-Agente_IA/README.md) |  |  |
+| [Agente IA con API OpenAI](04-Proyectos-Aplicados/IAG-P04-Agente_IA_con_API_OpenAI/README.md) |  |  |
+| [Agente IA de voz](04-Proyectos-Aplicados/IAG-P04-Agente_IA_de_voz/README.md) |  |  |
+| [Agentic GraphRAG para Contratos Comerciales](04-Proyectos-Aplicados/IAG-P04-Agentic%20GraphRAG%20para%20Contratos%20Comerciales/README.md) |  |  |
+| [Agentic RAG usando LangChain Parte 1](04-Proyectos-Aplicados/IAG-P04-Agentic-RAG-usando-LangChain-Parte-1/README.md) |  |  |
+| [Aplicación agente utilizando Streamlit y LangChain](04-Proyectos-Aplicados/IAG-P04-Aplicaci%C3%B3n-agente-utilizando-Streamlit-y-LangChain/README.md) |  |  |
+| [Contenedores Docker Útiles para Desarrolladores Agentes](04-Proyectos-Aplicados/IAG-P04-Contenedores-Docker-%C3%9Atiles-para-Desarrolladores-Agentes/README.md) |  |  |
+| [IA Agente y Futuro Herramientas de Gestión de Proyectos](04-Proyectos-Aplicados/IAG-P04-IA-Agente-y-Futuro-Herramientas-de-Gesti%C3%B3n-de-Proyectos/README.md) |  |  |
 | [Implementacion Agentic RAG LangChain Parte 1](04-Proyectos-Aplicados/IAG-P04-Implementacion-Agentic-RAG-LangChain-Parte-1/README.md) |  |  |
 | [Implementación Memoria a Largo Plazo](04-Proyectos-Aplicados/IAG-P04-Implementaci%C3%B3n-Memoria-a-Largo-Plazo/README.md) |  |  |
 | [Agente de IA para planificación de tareas](04-Proyectos-Aplicados/IAG-P04-Planificaci%C3%B3n-de-Tareas/README.md) | Planificación autónoma | Desarrollo de Soluciones |
@@ -59,6 +73,9 @@ Biblioteca profesional de conocimiento y aplicaciones.
 | [Aplicaciones Agentic RAG](05-Casos-de-Uso/IAG-C05-Aplicaciones-Agentic-RAG/README.md) |  |  |
 | [Aplicaciones Automatización Empresarial](05-Casos-de-Uso/IAG-C05-Aplicaciones-Automatizaci%C3%B3n-Empresarial/README.md) |  |  |
 | [Aplicaciones IA Servidor API Agéntico](05-Casos-de-Uso/IAG-C05-Aplicaciones-IA-Servidor-API-Ag%C3%A9ntico/README.md) |  |  |
+| [Agentes Generativos](06-Investigacion/IAG-I06-Agentes-Generativos/README.md) |  |  |
+| [Agentes IA Cambio en el Trabajo](06-Investigacion/IAG-I06-Agentes_IA_Cambio_en_el_Trabajo/README.md) |  |  |
+| [Sistema Multi Agente Para Investigación de Mercado](06-Investigacion/IAG-I06-Sistema-Multi-Agente-Para-Investigaci%C3%B3n-de-Mercado/README.md) |  |  |
 | [Preguntas Entrevistas Ingenieros IA](08-Recursos-Educativos/IAG-E08-Entrevistas-Ingenieros-IA/README.md) |  |  |
 | [Recursos](08-Recursos-Educativos/IAG-E08-Recursos/README.md) |  |  |
 | [Roadmap Devs](08-Recursos-Educativos/IAG-E08-Roadmap-Devs/README.md) |  |  |

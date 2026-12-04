@@ -1,0 +1,8 @@
+pydantic
+neo4j
+langchain
+fastapi
+react
+docker
+openai
+numpy
